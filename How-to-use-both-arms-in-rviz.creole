@@ -13,6 +13,19 @@ You will see a shapeless arm, so you need to write in console the type of dancin
 Now you would be able to see the perfect simulation.
 *You need to change arm_dancing package if it is the old version. Just add the following lines and only declare one arm
 
-config1.left_topic="left_arm/joint_states";
 
-config1.right_topic="right_arm/joint_states";
+config1.armId=1;
+
+
+config2.armId=2;
+
+
+config1.topic="left_arm/joint_states";
+
+
+config2.topic="right_arm/joint_states";
+
+
+	
+
+(basically you put 2 configs)
