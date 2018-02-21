@@ -1,6 +1,6 @@
 First of all, you need the "arm_dancing" package*. Just write in console:  
 
-`roslaunch  arm_description display.launch model:='rospack find arm_description'/urdf/arm_description.urdf gui:=true`
+{{{roslaunch arm_description display.launch model:=`rospack find arm_description`/urdf/arm_description.urdf gui:=true}}}
 
 You will see a shapeless arm, so you need to write in console the type of dancing that you want:
 
