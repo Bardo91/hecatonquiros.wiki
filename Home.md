@@ -13,7 +13,7 @@ Official doc in https://vigus.github.io/hecatonquiros/
   * sudo apt-get install libcairo2-dev libjasper-dev libpoppler-glib-dev libsdl2-dev libtiff5-dev libxrandr-dev
   * sudo apt-get install libccd-dev
   * git clone  --branch OpenSceneGraph-3.4  https://github.com/openscenegraph/OpenSceneGraph.git
-  * Openrave itself
+  * Openrave itself:
 ```
 git clone https://github.com/rdiankov/openrave.git
 cd openrave
