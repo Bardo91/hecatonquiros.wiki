@@ -13,11 +13,12 @@ Official doc in https://vigus.github.io/hecatonquiros/
   * sudo apt-get install libcairo2-dev libjasper-dev libpoppler-glib-dev libsdl2-dev libtiff5-dev libxrandr-dev
   * sudo apt-get install libccd-dev
   * git clone  --branch OpenSceneGraph-3.4  https://github.com/openscenegraph/OpenSceneGraph.git
+  * pip install sympy==0.7.1.0
   * Openrave itself:
 ```
 git clone https://github.com/rdiankov/openrave.git
 cd openrave
-git checkout 613706d77ff114f554c391f2822800eecc1fcb14
+git checkout 2befaa1b842320633a2a93046ebd456051f16bdc
 mkdir build ; cd build
 cmake -DODE_USE_MULTITHREAD=ON -DOPENRAVE_PLUGIN_MOBYRAVE=OFF -DOPT_FCL_COLLISION=OFF -DOPT_QTOSG_VIEWER=OFF -DOPT_DOUBLE_PRECISION=ON ..
 make -j `nproc`
