@@ -20,6 +20,6 @@ git clone https://github.com/rdiankov/openrave.git
 cd openrave
 git checkout latest_stable
 mkdir build ; cd build
-cmake -DODE_USE_MULTITHREAD=ON -DOPENRAVE_PLUGIN_MOBYRAVE=OFF -DOPT_FCL_COLLISION=OFF -DOPT_QTOSG_VIEWER=OFF -DOPT_DOUBLE_PRECISION=ON ..
+cmake ..
 make -j `nproc`
 ```
