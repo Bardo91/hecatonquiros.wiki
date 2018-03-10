@@ -24,4 +24,4 @@ cmake ..
 make -j `nproc`
 ```
 
-* `pip install numpy numpy-quaternion`
+* `pip install numpy numpy-quaternion numba`
