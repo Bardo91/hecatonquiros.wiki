@@ -23,3 +23,5 @@ mkdir build ; cd build
 cmake ..
 make -j `nproc`
 ```
+
+* `pip install numpy numpy-quaternion`
