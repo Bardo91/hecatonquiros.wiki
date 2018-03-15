@@ -18,7 +18,7 @@ Official doc in https://vigus.github.io/hecatonquiros/
 ```
 git clone https://github.com/rdiankov/openrave.git
 cd openrave
-git checkout latest_stable
+git checkout 2befaa1b842320633a2a93046ebd456051f16bdc
 mkdir build ; cd build
 cmake ..
 make -j `nproc`
