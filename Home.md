@@ -3,7 +3,7 @@ Welcome to the hecatonquiros wiki!
 Official doc in https://vigus.github.io/hecatonquiros/
 
 # DEPENDENCIES
-
+* tinyxml2 https://github.com/leethomason/tinyxml2
 * In order to use the arm controller with arduino it is necessary to install https://github.com/wjwwood/serial
 * OpenRAVE:
   * https://github.com/Tencent/rapidjson
