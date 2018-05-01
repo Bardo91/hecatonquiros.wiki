@@ -31,7 +31,7 @@ make -j `nproc`
 
 # Arm models
 ###  PWM servos Model 4 DoF
-
+![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/arm_4_dof/pwm_model/arm_4dof_pwm.PNG)
 ###  Feetech serial servos Model 4 DoF
 
 # Tools
