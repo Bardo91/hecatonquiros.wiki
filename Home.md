@@ -31,9 +31,9 @@ make -j `nproc`
 
 # Arm models
 ###  PWM servos Model 4 DoF
-![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/arm_4_dof/pwm_model/arm_4dof_pwm.PNG)
-###  Feetech serial servos Model 4 DoF
 
+###  Feetech serial servos Model 4 DoF
+![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/arm_4_dof/serial_model/arm_4dof_pwm.PNG)
 # Tools
 ### Gripper 0 Dof PWM
 
@@ -42,3 +42,4 @@ make -j `nproc`
 ### Gripper 2 Dof PWM
 
 ### Docking Tool
+![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/tools/positioner/positioner_cad_joints.jpg)
