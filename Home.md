@@ -36,10 +36,10 @@ make -j `nproc`
 ![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/arm_4_dof/serial_model/arm_4dof_pwm.PNG)
 # Tools
 ### Gripper 0 Dof PWM
-
+![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/tools/gripper/pwm_model/gripper_pwm_0dof.PNG)
 ### Gripper 1 Dof PWM
-
+![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/tools/gripper/serial_model/gripper_serie_0dof.PNG)
 ### Gripper 2 Dof PWM
-
+![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/tools/gripper/serial_model_6DoF/gripper_serie_2dof.PNG)
 ### Docking Tool
 ![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/tools/positioner/positioner_cad_joints.jpg)
