@@ -28,3 +28,17 @@ make -j `nproc`
 
 # TUTORIALS
 [tutorial gazebo](https://github.com/ViGUS/hecatonquiros/wiki/Tutorial-gazebo)
+
+# Arm models
+###  PWM servos Model 4 DoF
+
+###  Feetech serial servos Model 4 DoF
+
+# Tools
+### Gripper 0 Dof PWM
+
+### Gripper 1 Dof PWM
+
+### Gripper 2 Dof PWM
+
+### Docking Tool
