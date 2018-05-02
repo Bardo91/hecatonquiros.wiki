@@ -43,3 +43,6 @@ make -j `nproc`
 ![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/tools/gripper/serial_model_6DoF/gripper_serie_2dof.PNG)
 ### Docking Tool
 ![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/cad_models/tools/positioner/positioner_cad_joints.jpg)
+
+# Arm Tester GUI
+![](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/arm_controller/doc/resources/arm_gui.png)
