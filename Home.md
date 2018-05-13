@@ -14,6 +14,7 @@ Official doc in https://vigus.github.io/hecatonquiros/
   * sudo apt-get install libccd-dev
   * git clone  --branch OpenSceneGraph-3.4  https://github.com/openscenegraph/OpenSceneGraph.git
   * pip install sympy==0.7.1.0
+  * `pip install numpy numpy-quaternion numba`
   * Openrave itself:
 ```
 git clone https://github.com/rdiankov/openrave.git
@@ -23,8 +24,6 @@ mkdir build ; cd build
 cmake ..
 make -j `nproc`
 ```
-
-* `pip install numpy numpy-quaternion numba`
 
 # TUTORIALS
 [tutorial gazebo](https://github.com/ViGUS/hecatonquiros/wiki/Tutorial-gazebo)
