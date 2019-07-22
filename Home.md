@@ -2,6 +2,23 @@ Welcome to the hecatonquiros wiki!
 
 Official doc in https://vigus.github.io/hecatonquiros/
 
+# INSTALLATION
+
+1. Install dependencies
+```
+git clone https://github.com/Bardo91/hecatonquiros
+cd hecatonquiros
+bash scripts/install_dependencies.sh
+```
+2. Compile library and install
+```
+cd build
+cmake ..
+make -j4
+sudo make install
+```
+
+
 # DEPENDENCIES
 * tinyxml2 https://github.com/leethomason/tinyxml2
 * In order to use the arm controller with arduino it is necessary to install https://github.com/wjwwood/serial
