@@ -1,3 +1,5 @@
+![Logo](https://raw.githubusercontent.com/ViGUS/hecatonquiros/master/hecatonquiros.png)
+
 Welcome to the hecatonquiros wiki!
 
 Official doc in https://vigus.github.io/hecatonquiros/
